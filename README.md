@@ -1,23 +1,35 @@
 # PulsePost
 
-Hosted social media scheduler: plan, schedule and publish posts to your social networks from one calendar, with a remote MCP server for AI agents.
+Hosted social media scheduler: plan, schedule and publish posts to your social networks from one calendar, with a remote MCP server for AI assistants.
 
 - Website: https://nindzia.com
-- Pricing: https://nindzia.com/#pricing (plans from $9/month, 14-day trial)
-- Remote MCP server (Streamable HTTP): `https://nindzia.com/mcp` — OAuth ("Sign in with PulsePost") or `Authorization: Bearer <API key>`
-- MCP setup docs: https://nindzia.com/ai-agents
+- Plans: https://nindzia.com/#pricing (14-day trial)
+- Remote MCP server (Streamable HTTP): `https://nindzia.com/mcp`, sign in with OAuth ("Sign in with PulsePost") or send `Authorization: Bearer <API key>`
+- Setup guides: https://nindzia.com/ai-agents and https://nindzia.com/docs/mcp
 - Official MCP Registry: `com.nindzia/pulsepost`
-- Glama connector: https://glama.ai/mcp/connectors/com.nindzia/pulsepost
-- Free pre-flight checker for post limits: https://nindzia.com/preflight
 
-## MCP tools
+## Connect
 
-List connected channels, read per-network posting rules, create drafts, schedule or publish posts, manage the queue, and upload media from a URL.
+Cursor / VS Code / most MCP clients (`.mcp.json`):
+
+```json
+{ "mcpServers": { "pulsepost": { "url": "https://nindzia.com/mcp" } } }
+```
+
+Your client opens the PulsePost sign-in page the first time; approve access and you are connected. Access is limited to your own workspace and can be revoked in PulsePost under Settings > Apps.
+
+## What the assistant can do
+
+List your connected channels and groups, read each channel's posting rules, create drafts, scheduled or immediate posts, list and delete posts, change post settings, and add images or videos from a URL to your media library.
+
+## Supported networks
+
+X, Bluesky, Mastodon, Telegram, Discord, Nostr, YouTube, Lemmy, Tumblr, Slack, DEV.to and more. Available channels depend on what you connect.
 
 ## Source code
 
-PulsePost is built on the open-source [Postiz](https://github.com/gitroomhq/postiz-app) (AGPL-3.0). The complete modified source of the running service is offered at https://nindzia.com/source.
+Parts of PulsePost are open-source software under the GNU AGPL-3.0. The source of those parts, including our modifications, is available at https://nindzia.com/source. The files in this repository (configuration and documentation) are under the MIT licence.
 
 ## Support
 
-support@nindzia.com
+support@nindzia.com, https://nindzia.com/contact
