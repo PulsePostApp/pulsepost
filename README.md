@@ -33,3 +33,6 @@ Parts of PulsePost are open-source software under the GNU AGPL-3.0. The source o
 ## Support
 
 support@nindzia.com, https://nindzia.com/contact
+
+
+[![AllMCPs Verified](https://allmcps.com/api/badge/pulsepost)](https://allmcps.com/mcp/pulsepost?verify=e0847d36-cae4-44b4-aea2-95c6c0c68a7d)
